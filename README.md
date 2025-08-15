@@ -1,1 +1,1 @@
-# repositorio-local
+# repositorio-local para estudos
